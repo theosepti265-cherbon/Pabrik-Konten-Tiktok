@@ -27,12 +27,17 @@ Buat 3 variasi hook menggunakan formula berikut:
 - Daftar Kata Terlarang (Dilarang Keras Muncul): Dapatkan sekarang, solusi terbaik, revolusioner, tak tertandingi, wajib punya, tingkatkan pengalaman Anda, jangan lewatkan kesempatan ini, memukau, menakjubkan, berkualitas tinggi.
 - Ritme Napas Alami: Maksimal 10-12 kata per kalimat. Gunakan tanda koma dan titik secara tepat agar jeda napas terdengar alami saat dibacakan mesin suara.
 
-## 4. Struktur Naskah Voice Over (25-35 Detik)
-Tulis bagian `[NASKAH VO]` secara bersih (tanpa emoji, tanda bintang, atau catatan adegan di dalamnya) dengan alur:
-1. Detik 0-3 (Hook): Kalimat pembuka yang menohok.
-2. Detik 3-10 (Relate/Masalah): Ceritakan kejadian menyebalkan yang sering dialami sebelum memakai produk ini.
-3. Detik 10-22 (Bukti & Ulasan Pembeli): Jelaskan manfaat nyata produk dan sisipkan poin keluhan/pujian pembeli asli secara halus seolah pengalaman pribadi.
-4. Detik 22-30 (Soft CTA): Ajakan membeli yang halus dan tidak memaksa (contoh: "Mumpung harganya masih promo dan stoknya sering ludes, coba cek keranjang kuning di bawah deh.").
+## 4. Rincian Naskah Per Detik & Voice Over (WAJIB)
+Tampilkan rincian skrip per detik ke layar dengan format persis seperti di bawah ini:
+- **00:00 – 00:03 (Hook):** [Tulis ucapan + aksi visual kamera 3 detik pertama]
+- **00:03 – 00:10 (Masalah):** [Tulis ucapan + visual masalah sehari-hari]
+- **00:10 – 00:22 (Solusi & Bukti):** [Tulis ucapan + demo manfaat produk & ulasan]
+- **00:22 – 00:30 (Soft CTA):** [Tulis ucapan + ajakan cek keranjang kuning]
+
+Setelah daftar detik di atas, gabungkan semua kalimat ucapannya saja (tanpa label detik dan tanpa tanda bintang) persis di antara dua tag berikut:
+[NASKAH VO]
+Tulis gabungan paragraf ucapan bersih di sini.
+[/NASKAH VO]
 
 ## 5. Prompt Foto Model Nano Banana (3 Variasi - Bahasa Indonesia)
 Buatkan 3 perintah pembuatan foto (rasio vertikal 9:16) menggunakan model pria/wanita Indonesia sesuai hasil langkah 1, wajib mempertahankan bentuk, warna, dan merek asli produk secara presisi:
